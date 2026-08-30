@@ -1,0 +1,6 @@
+{
+  "name": "چادر سرای احمدی",
+  "description": "فروشگاه تخصصی چادر سرای احمدی - تولید و عرضه انواع چادر زنانه مشکی با طراحی شیک و کیفیت برتر. وقار، زیبایی، انتخابی ماندگار.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
